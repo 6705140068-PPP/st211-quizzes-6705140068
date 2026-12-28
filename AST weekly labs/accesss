@@ -1,0 +1,5 @@
+def check_access(user_role, is_active):
+    access = "denied"
+    if is_active and user_role == "admin":
+        access = "granted"
+    return access
